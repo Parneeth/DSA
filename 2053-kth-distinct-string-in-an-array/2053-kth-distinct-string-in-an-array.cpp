@@ -12,13 +12,13 @@ public:
         {
             if(mpp[arr[i]]==1)
             {
-                ans.push_back(arr[i]);
+                k--;
+            }
+            if(k==0)
+            {
+                return arr[i];
             }
         }
-        if(ans.size()<k)
-        {
-            return "";
-        }
-        return ans[k-1];
+        return "";
     }
 };
